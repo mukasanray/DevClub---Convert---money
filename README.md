@@ -46,7 +46,7 @@ Como executar o projeto
 Não é necessário instalar dependências para uma versão desenvolvida
 apenas com HTML, CSS e JavaScript no navegador.
 1. Faça o download ou clone este repositório:
-   git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+   git clone https://github.com/mukasanray/DevClub---Converter---dinheiro.git
 2. Acesse a pasta do projeto:
    cd NOME-DA-PASTA
 3. Abra o arquivo index.html no navegador.
